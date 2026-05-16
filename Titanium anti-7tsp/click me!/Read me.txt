@@ -1,0 +1,27 @@
+==================================================
+        TITANIUM ANTI-7TSP v1.0 by EndX133
+==================================================
+
+
+This is the first release version. I created this tool to fix system 
+issues and icon glitches caused by 7tsp. Since 7tsp is a very 
+"lottery-style" program (unpredictable), this script acts as a 
+professional fixer for your Windows environment.
+
+--------------------------------------------------
+                 !!! DISCLAIMER !!!
+  Developer EndX133 is NOT responsible for your PC! 
+     You take full responsibility for your actions.
+--------------------------------------------------
+
+An emergency backup will be created in case of system failure. 
+WARNING: If you do not run this program as an Administrator, 
+your computer may crash. 
+
+STRICT ADVICE: Always create a manual System Restore Point 
+before using this tool to ensure you can recover your PC 
+in case of a crash!
+
+==================================================
+Developer: EndX133 Contact: vlad.dv133@gmail.com
+==================================================
